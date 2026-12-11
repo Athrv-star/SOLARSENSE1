@@ -1,0 +1,13 @@
+{
+  "source": "NASA SRTM + GMTED2010 via AWS Open Data Mapzen Terrarium Tiles (Zoom 6)",
+  "unit": "meters",
+  "dtype": "int16_le",
+  "cols": 280,
+  "rows": 300,
+  "latMin": 6.0,
+  "latMax": 37.5,
+  "lonMin": 67.5,
+  "lonMax": 98.0,
+  "minElevationM": -5238,
+  "maxElevationM": 6886
+}
